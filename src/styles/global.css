@@ -1,0 +1,18 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg,#07339b,#000000);
+  color: #e2e8f0;
+}
+
+/* MAIN GRID LAYOUT */
+.main-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr 320px;
+  height: 100vh;
+}
